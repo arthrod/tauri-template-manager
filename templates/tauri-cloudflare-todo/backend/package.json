@@ -13,7 +13,7 @@
   "dependencies": {
     "@neondatabase/serverless": "^1.0.1",
     "better-auth": "^1.4.13",
-    "drizzle-orm": "^0.44.6",
+    "drizzle-orm": "^0.45.2",
     "hono": "^4.6.10",
     "nanoid": "^5.0.8"
   },
