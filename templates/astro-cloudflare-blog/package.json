@@ -12,6 +12,6 @@
     "db:migrate": "pnpm --filter @astro-cloudflare-blog/web db:migrate"
   },
   "devDependencies": {
-    "turbo": "^2.5.6"
+    "turbo": "^2.9.14"
   }
 }
